@@ -1,0 +1,18 @@
+# Introduction
+## What it is
+Field Day Log Server (aka Field Day LS, FDLS) is a perl-based server application intended to receive Field Day log entries from HamLog clients and store them in a mysql database. A small php-based web application is included which can display various statistics and data from the contact log.
+## How it came about
+A fledgling club, the Barred Owl Radio Club, used paper logs during their first Field Day operation. A couple hundred contacts were made, and paper worked okay, but a more efficient logging method was desired. Some sort of electronic logging system seemed like a good next step. Various options were considered: custom built arduino-based hardware loggers, N1MM+, hacked QuickPad Pro devices running custom code, FDLog, and of course resignation to just use paper again. HamLog on android was initially discounted; the client software seemed like it might fit the bill, but the server only ran on OSX, and the power drain to run a laptop for 24 hours was too much. Since the club operates in the battery class, a very low power logging solution was desired.
+Detrick, KI4STU, decided one day to capture network traffic between the HamLog android clients and the OSX server. It turned out that the communication protocol between client and server was very simple.
+## What it isn't
+# Prerequisites
+# Installing
+# Configuration
+# Testing
+# Field Day
+# After Actions
+## In The Field
+## Log Submission
+## Data Export
+## Data Purge
+# Support
