@@ -21,7 +21,7 @@ Install Raspbian on an SD card. Upon first boot, log in (via ssh or keyboard/mon
 * Run _sudo apt-get update_ and _sudo apt-get dist-upgrade_ to patch the system (this takes about 30 minutes on a Pi ZeroW)
 * Run _sudo apt-get git_
 * Pull the FDLS server software onto the Pi: _git clone https://github.com/KI4STU/Field-Day-LS_
-* Run _./Field-Day-LS/install.sh
+* Run _./Field-Day-LS/install.sh_
 The installer should step through the rest of the installation process.
 # Configuration
 # Testing
