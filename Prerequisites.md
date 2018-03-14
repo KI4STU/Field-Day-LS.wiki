@@ -1,0 +1,3 @@
+# Prerequisites
+A Linux machine with perl and mysql at the minimum. Optionally php (for the simple Web interface), phpmyadmin (to ease mysql administration), and a Web server (apache has been tested, but as simple as it all is another should work). HamLog client software running on android, iOS, or OSX. It should be noted that these applications are not free or open source. It should also be noted that it has only been tested with android clients and it is expected that additional development, however minor, will be needed to suport the apple clients.  
+Development was done on a Raspberry Pi model B, and the inaugural Field Day run was on a Raspberry Pi Zero W. It should likely work on similar Linux systems.
