@@ -19,7 +19,7 @@ During the installation process, you'll eventually be asked a couple of question
 
 TBD: put a screenshot here
 
-Then, it'll ask for a password that _phpmyadmin_ should use for its account. You can set this password to whatever you like, just be sure you remember it if you want to use phpmyadmin to browse the database. Here's what the prompts look like:
+Then, it'll ask for a password that _phpmyadmin_ should use for its account. For ease, it's recommended to set this to _fieldday_. If you set it to something else, the perl script will need to be reconfigured to use the new password. Here's what the prompts look like:
 
 TBD: put screenshots here
 
