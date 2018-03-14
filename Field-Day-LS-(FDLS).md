@@ -18,11 +18,16 @@ The server should run on any model Pi, but was built with the expectation that i
 Install Raspbian on an SD card. Upon first boot, log in (via ssh or keyboard/monitor) and perform some basic initial setup:
 * Change the default password
 * Run _sudo raspi-config_
-* Run _sudo apt-get update_ and _sudo apt-get dist-upgrade_ to patch the system (this takes about 30 minutes on a Pi ZeroW)
-* Run _sudo apt-get git_
-* Pull the FDLS server software onto the Pi: _git clone https://github.com/KI4STU/Field-Day-LS_
-* Run _./Field-Day-LS/install.sh_
-The installer should step through the rest of the installation process.
+* Run _sudo apt-get update_ and _sudo apt-get dist-upgrade_ to patch the system (this takes about 30 minutes on a Pi ZeroW with cable internet)
+
+You'll probably have a reboot after running raspi-config, and another after the system updates. When all that is done, you can pull down FDLS:
+* Run _sudo apt-get install git_
+* Clone the FDLS server software onto the Pi: _git clone https://github.com/KI4STU/Field-Day-LS_
+* Change into the FDLS directory: _cd Field-Day-LS_
+* Run the installer: _./install.sh_
+
+The installer script should step through the rest of the installation process.
+
 # Configuration
 # Testing
 # Field Day
