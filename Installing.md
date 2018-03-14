@@ -1,0 +1,26 @@
+# Installing
+## The Pi
+The server should run on any model Pi, but was built with the expectation that it would be run on a Pi ZeroW. It should do equally well on another Pi model with a wireless adapter that supports AP mode (not all adapters do). It needs a minimum of resources, so the _lite_ version of Raspbian and a 4G SD card will suffice.
+### Fresh Install
+Install Raspbian on an SD card. Upon first boot, log in (via ssh or keyboard/monitor) and perform some basic initial setup:
+* Change the default password
+* Run _sudo raspi-config_
+* Run _sudo apt-get update_ and _sudo apt-get dist-upgrade_ to patch the system (this takes about 30 minutes on a Pi ZeroW with cable internet)
+
+You'll probably have a reboot after running raspi-config, and another after the system updates. When all that is done, you can pull down FDLS:
+* Run _sudo apt-get install git_
+* Clone the FDLS server software onto the Pi: _git clone https://github.com/KI4STU/Field-Day-LS_
+* Change into the FDLS directory: _cd Field-Day-LS_
+* Run the installer: _./install.sh_
+
+The installer script should step through the rest of the installation process. It takes quite a while to complete. Most of the time is spent downloading and installing packages to support the server.
+
+During the installation process, you'll eventually be asked a couple of questions about the _phpmyadmin_ installation. First, it'll ask you if you want to use dbconfig:
+
+TBD: put a screenshot here
+
+Then, it'll ask for a password that _phpmyadmin_ should use for its account. You can set this password to whatever you like, just be sure you remember it if you want to use phpmyadmin to browse the database. Here's what the prompts look like:
+
+TBD: put screenshots here
+
+When the installation has completed, the Pi will reboot. When it comes back up, it should be acting like an access point, and you should be able to connect to a new WiFi network named _fieldday_. Note: if you connect to this network, you will not have internet access!
