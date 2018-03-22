@@ -1,13 +1,13 @@
 # Installing
 ## The Pi
-The server should run on any model Pi, but was built with the expectation that it would be run on a Pi ZeroW. It should do equally well on another Pi model with a wireless adapter that supports AP mode (not all adapters do). It needs a minimum of resources, so the _lite_ version of Raspbian and a 4G SD card will suffice.
+The server should run on any model Pi, but was built with the expectation that it would be run on a Pi ZeroW. It should do equally well on another Pi model with a wireless adapter that supports AP mode (not all adapters do). It needs a minimum of resources, so the _lite_ version of Raspbian and a 4G SD card will suffice. It should also run on other linux-based systems, but none have been tested. The system is designed and expected to run headless (without keyboard/monitor), but keyboard and monitor can be used if you so desire.
 ### Fresh Install
-Install Raspbian on an SD card. Upon first boot, log in (via ssh or keyboard/monitor) and perform some basic initial setup:
+Install Raspbian on an SD card. Upon first boot, log in (via ssh or keyboard/monitor) and perform some basic initial setup, like you would do on any fresh Pi install:
 * Change the default password
 * Run _sudo raspi-config_
 * Run _sudo apt-get update_ and _sudo apt-get dist-upgrade_ to patch the system (this takes about 30 minutes on a Pi ZeroW with cable internet)
 
-You'll probably have a reboot after running raspi-config, and another after the system updates. When all that is done, you can pull down FDLS:
+You'll probably have a reboot after running raspi-config, and another after the system updates. When all that is done, you can pull down FDLS. This can be done via ssh, or within a terminal window if you're running a GUI:
 * Run _sudo apt-get install git_
 * Clone the FDLS server software onto the Pi: _git clone https://github.com/KI4STU/Field-Day-LS_
 * Change into the FDLS directory: _cd Field-Day-LS_
@@ -15,11 +15,11 @@ You'll probably have a reboot after running raspi-config, and another after the 
 
 The installer script should step through the rest of the installation process. It takes quite a while to complete. Most of the time is spent downloading and installing packages to support the server.
 
-During the installation process, you'll eventually be asked a couple of questions about the _phpmyadmin_ installation. First, it'll ask you if you want to use dbconfig:
+During the installation process, you'll eventually be asked a couple of questions about the _phpmyadmin_ installation. First, it'll ask you if you want to use dbconfig, answer _YES_:
 
 TBD: put a screenshot here
 
-Then, it'll ask for a password that _phpmyadmin_ should use for its account. For ease, it's recommended to set this to _fieldday_. If you set it to something else, the perl script will need to be reconfigured to use the new password. Here's what the prompts look like:
+Then, it'll ask for a password that _phpmyadmin_ should use for its account. For ease, it's recommended to set this to _fieldday_. If you set it to something else, the perl and several php scripts will need to be reconfigured to use the new password. Here's what the prompts look like:
 
 TBD: put screenshots here
 
