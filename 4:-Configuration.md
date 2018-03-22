@@ -22,7 +22,9 @@ If you desire that a different SSID and/or passphrase be used, either because of
 * /etc/hostapd/hostapd.conf
 
 ## IP Addressing
-The default install, when configuring the system to act as an access point, uses addressing in the 172.16.54.0/24 network.
+The default install, when configuring the system to act as an access point, uses addressing in the 172.16.54.0/24 network. If different addressing is desired, the following files must be updated:
+* /etc/dhcpcd.conf
+* /etc/udhcpd.conf
 
 # ADIF Export
 The default web interface provides a mechanism to export log entries from the database in CSV format. While hidden from view, another export function exists which attempts to export the database in ADIF format. This function is not currently made available in any obvious way through the current web interface. This is because the _mode_ data stored by HamLog clients does not comply with the ADIF specification (an issue is open regarding this; it must be addressed on the client software). The same problem exists within the CSV export, but as the CSV export function was already provided for by the original HLFDS server by Pignology it was decided to be left in. The CSV export, in its current form, can also be useful for generating the submission packet at the end of Field Day, even if it cannot be readily imported into another log repository.
