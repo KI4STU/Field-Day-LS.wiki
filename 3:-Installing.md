@@ -17,7 +17,7 @@ The installer script should step through the rest of the installation process. I
 
 During the installation process, you'll eventually be asked a couple of questions about the _phpmyadmin_ installation. First, it'll ask you if you want to use dbconfig, answer _YES_:
 
-TBD: put a screenshot here
+![dbconfig screen]([[images/dbconfig.png]])
 
 Then, it'll ask for a password that _phpmyadmin_ should use for its account. For ease, it's recommended to set this to _fieldday_. If you set it to something else, the perl and several php scripts will need to be reconfigured to use the new password. Here's what the prompts look like:
 
