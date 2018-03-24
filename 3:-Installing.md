@@ -17,10 +17,10 @@ The installer script should step through the rest of the installation process. I
 
 During the installation process, you'll eventually be asked a couple of questions about the _phpmyadmin_ installation. First, it'll ask you if you want to use dbconfig, answer _YES_:
 
-[[images/dbconfig.png|alt=dbconfig]]
+[[images/dbconfig.png|alt="dbconfig question"]]
 
 Then, it'll ask for a password that _phpmyadmin_ should use for its account. For ease, it's recommended to set this to _fieldday_. If you set it to something else, the perl and several php scripts will need to be reconfigured to use the new password. Here's what the prompts look like:
 
-TBD: put screenshots here
+[[images/phpmyadmin.png|alt="phpmyadmin config screenshot"]]
 
 When the installation has completed, the Pi will reboot. When it comes back up, it should be acting like an access point, and you should be able to connect to a new WiFi network named _fieldday_. Note: if you connect to this network, you will not have internet access!
