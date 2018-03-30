@@ -1,5 +1,13 @@
 # Installing
-Installation takes a while. The installation of the actual FDLS server doesn't take long, but the overall process does as a result of the number of supporting packages (sql server, web server, etc.) that get installed. Most of the installation can be left unattended, but a few questions will need to be answered along the way.
+Installation takes a while. The installation of the actual FDLS server doesn't take long, but the overall process does as a result of the number of supporting packages (sql server, web server, etc.) that get installed. Most of the installation can be left unattended, but a few questions will need to be answered along the way. Here is a rough timescale:
+
+*install git: 90 seconds
+*from running 'install.sh' until "apache" question: 2 minutes
+*from "apache" question until "dbconfig" question: 30 minutes
+*from "dbconfig" question until "power savings" question: 5 minutes
+*from "power savings" question until reboot: 2 minutes
+
+This works out to about 40 minutes total from when you first start the install script until the pi reboots. When it boots up it should be ready for logging use.
 
 ## The Pi
 The server should run on any model Pi, but was built with the expectation that it would be run on a Pi ZeroW. It should do equally well on another Pi model with a wireless adapter that supports AP mode (not all adapters do). It needs a minimum of resources, so the _lite_ version of Raspbian and a 4G SD card will suffice. It should also run on other linux-based systems, but none have been tested. The system is designed and expected to run headless (without keyboard/monitor), but keyboard and monitor can be used if you so desire.
