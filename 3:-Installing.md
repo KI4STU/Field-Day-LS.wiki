@@ -1,4 +1,6 @@
 # Installing
+Installation takes a while. The installation of the actual FDLS server doesn't take long, but the overall process does as a result of the number of supporting packages (sql server, web server, etc.) that get installed. Most of the installation can be left unattended, but a few questions will need to be answered along the way.
+
 ## The Pi
 The server should run on any model Pi, but was built with the expectation that it would be run on a Pi ZeroW. It should do equally well on another Pi model with a wireless adapter that supports AP mode (not all adapters do). It needs a minimum of resources, so the _lite_ version of Raspbian and a 4G SD card will suffice. It should also run on other linux-based systems, but none have been tested. The system is designed and expected to run headless (without keyboard/monitor), but keyboard and monitor can be used if you so desire.
 ### Fresh Install
