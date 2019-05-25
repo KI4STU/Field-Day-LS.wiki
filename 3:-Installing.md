@@ -27,7 +27,7 @@ The installer script should step through the rest of the installation process. I
 
 During the installation process, you'll eventually be asked which webserver to reconfigure. Select _apache2_:
 
-[[images/webserver.png|alt="webserver question"]]
+<screenshot needed>
 
 During the installation process, you'll eventually be asked a couple of questions about the _phpmyadmin_ installation. First, it'll ask you if you want to use dbconfig, answer _YES_:
 
