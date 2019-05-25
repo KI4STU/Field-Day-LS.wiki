@@ -7,4 +7,4 @@ Detrick, K4IZ (then KI4STU), decided one day to capture network traffic between 
 ### In the interest of openness
 Early this year I learned of a similar open-source server application written by the original author of HamLog. While very similar on the surface, there are some differences under the hood. The author also wrote a [blog entry](http://blog.pignology.net/2017/04/hamlog-field-day-server-with-twist.html) about it, which includes a link to the other server software. Some ideas (install script, web interface) from that server package have been adopted by FDLS.
 ## What it isn't
-It isn't capable of rig control (neither the original Pignology application or the open source server).
+It isn't capable of rig control (neither the original Pignology application or the open source server). It also hasn't been tested with iOS clients. Based on feedback, it appears that the iOS clients have a somewhat different configuration and it is likely they will not work without some workarounds or further development.
