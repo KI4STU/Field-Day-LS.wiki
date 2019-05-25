@@ -25,6 +25,10 @@ You'll probably have a reboot after running raspi-config, and another after the 
 
 The installer script should step through the rest of the installation process. It takes quite a while to complete. Most of the time is spent downloading and installing packages to support the server.
 
+During the installation process, you'll eventually be asked which webserver to reconfigure. Select _apache2_:
+
+[[images/webserver.png|alt="webserver question"]]
+
 During the installation process, you'll eventually be asked a couple of questions about the _phpmyadmin_ installation. First, it'll ask you if you want to use dbconfig, answer _YES_:
 
 [[images/dbconfig.png|alt="dbconfig question"]]
