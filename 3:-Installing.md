@@ -10,7 +10,7 @@ Installation takes a while. The installation of the actual FDLS server doesn't t
 This works out to about 40 minutes total from when you first start the install script until the pi reboots. It doesn't account for how long it'll take for you to copy the initial raspbian image to an sdcard, get internet access configured, run through 'raspi-config', and update/patch the system.
 
 ## The Pi
-The server should run on any model Pi, but was built with the expectation that it would be run on a Pi ZeroW. It should do equally well on another Pi model with a wireless adapter that supports AP mode (not all adapters do). It needs a minimum of resources, so the _lite_ version of Raspbian and a 4G SD card will suffice. It should also run on other linux-based systems, but none have been tested. The system is designed and expected to run headless (without keyboard/monitor), but keyboard and monitor can be used if you so desire.
+The server should run on any model Pi, but was built with the expectation that it would be run on a Pi ZeroW. It should do equally well on another Pi model with a wireless adapter that supports AP mode (not all adapters do). It needs a minimum of resources, so the _lite_ version of Raspbian and a 4G SD card will suffice. It should also run on other linux-based systems, but none have been tested. The system is designed and expected to run headless (without keyboard/monitor), but keyboard and monitor (or VNC if you did a full Raspbian install) can be used if you so desire.
 ### Fresh Install
 Install Raspbian on an SD card. Upon first boot, log in (via ssh or keyboard/monitor) and perform some basic initial setup, like you would do on any fresh Pi install:
 * Change the default password 
